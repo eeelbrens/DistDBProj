@@ -1,0 +1,4 @@
+fastapi
+uvicorn
+psycopg[binary,pool]>=3.2
+locust
